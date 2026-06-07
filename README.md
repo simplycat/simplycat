@@ -1,10 +1,16 @@
-✨<br>
+## Welcome to my GitHub
 🔐 Interested in cybersecurity technology, data privacy, emerging web technologies, and product marketing.<br>
 🎓 Currently studying for my Masers of Science, Cybersecurity.<br>
 ✍️ A passionate writer with a knack for storytelling.<br>
-💻 A full-stack developer of my own web properties, pioneering a better path forward with secure microsite web experiences.<br>
-✨<br>
-<br>
-Selected Work<br>
-catallen.dev/<br>
-catallen.media/<br>
+💻 A full-stack developer of my own web properties, pioneering a better path forward with secure microsite web experiences.
+
+### Currently Working On
+Defense Frequency: Real-world, real-time physical threat detection <br>
+Learn more and become an investor: https://defensefrequency.com/
+
+### Selected Portfolio Work
+https://catallen.dev/ <br>
+https://catallen.media/
+
+### LinkedIn
+https://linkedin.com/in/cat-allen/
