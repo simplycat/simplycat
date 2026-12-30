@@ -5,12 +5,13 @@
 💻 A full-stack developer of my own web properties, pioneering a better path forward with secure microsite web experiences.
 
 ### Currently Working On
-Defense Frequency: Real-world, real-time physical threat detection <br>
-Learn more and become an investor: https://defensefrequency.com/
+
+## Defense Frequency: Real-world, real-time physical threat detection <br>
+https://defensefrequency.com/
+
+## Cybersecurity Cat: Complex Threats. SImple Language. Accurate Risk Analysis.
+https://cybersecuritycat.com/
 
 ### Selected Portfolio Work
 https://catallen.dev/ <br>
 https://catallen.media/
-
-### LinkedIn
-https://linkedin.com/in/cat-allen/
