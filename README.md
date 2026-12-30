@@ -12,6 +12,6 @@ https://defensefrequency.com/
 ### Cybersecurity Cat: Complex Threats. SImple Language. Accurate Risk Analysis.
 https://cybersecuritycat.com/
 
-### Selected Portfolio Work
+## Selected Portfolio Work
 https://catallen.dev/ <br>
 https://catallen.media/
